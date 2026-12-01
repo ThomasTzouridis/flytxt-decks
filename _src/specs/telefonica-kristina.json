@@ -1,0 +1,38 @@
+{
+ "slug": "telefonica-kristina",
+ "name": "Kristina",
+ "first": "Kristina",
+ "company": "Telefónica",
+ "site": "o2.de · Mobile and home internet, Germany",
+ "logo": "telefonica-kristina_logo.png",
+ "shot": "telefonica-kristina_shot.jpg",
+ "headline": "Turn Telefónica’s usage data into contracts that stay.",
+ "saw": [
+  "Your homepage sells prepaid and postpaid tariffs, smartphone contracts, home internet and family bundles to every visitor the same way, whether they arrive looking for a cheap plan or a top device.",
+  "Once a customer is logged in, their data use, roaming trips, device age and the tariff they outgrew predict the next upgrade and the next cancellation. Today that signal sits in analytics, not in the message they receive.",
+  "Cross-sell, upsell and anti churn campaigns for tariffs, bundles and home internet are built by hand, per segment, per month. The customer who is about to leave this week gets the same offer as everyone else, or none at all."
+ ],
+ "help_intro": "Three places where an AI that decides per customer, not per segment, pays for itself in the first quarter.",
+ "cases": [
+  {
+   "head": "Stop the cancellation before the bill arrives",
+   "text": "The AI reads data use, roaming trips and support calls to flag who is about to leave. It picks the tariff change, channel and moment for each person.",
+   "kpi": "28%",
+   "kpi_label": "lower churn, measured at Flytxt telecom clients"
+  },
+  {
+   "head": "Match the right plan to each customer",
+   "text": "Next best tariff, bundle or home internet offer per customer, based on what they use. Families get multi-line offers, roaming users get travel options, not a blanket mailing.",
+   "kpi": "+17%",
+   "kpi_label": "category subscriptions at an OTT client"
+  },
+  {
+   "head": "Keep every contract in active use",
+   "text": "Personal nudges by email and SMS when usage drops, such as a roaming pass before a trip. Each customer gets a reason to use what they already pay for.",
+   "kpi": "+18%",
+   "kpi_label": "streaming activity at an OTT client"
+  }
+ ],
+ "call_url": "https://calendly.com/tanja-morsch-flytxt/30min",
+ "linkedin": "https://www.linkedin.com/in/tanja-morsch-weekone"
+}
