@@ -1,0 +1,38 @@
+{
+ "slug": "deutsche-telekom-henning",
+ "name": "Henning",
+ "first": "Henning",
+ "company": "Deutsche Telekom",
+ "site": "telekom.com · Telecom, TV and home internet, Germany",
+ "logo": "deutsche-telekom-henning_logo.png",
+ "shot": "deutsche-telekom-henning_shot.jpg",
+ "headline": "Turn Deutsche Telekom’s usage data into customers that stay.",
+ "saw": [
+  "Your homepage sells tariffs, home internet and TV content to every visitor the same way, whether they arrive as private customers or as a business.",
+  "Once a customer is on a tariff, what they stream, how much data they use and which add-ons they never touch predicts the next upgrade and the next cancellation. That signal sits in analytics, not in the message they receive.",
+  "Cross-sell, upsell and retention campaigns for tariffs and home internet are built by hand, per segment, per month. The private customer who is about to leave this week gets the same offer as everyone else, or none at all."
+ ],
+ "help_intro": "Three places where an AI that decides per customer, not per segment, pays for itself in the first quarter.",
+ "cases": [
+  {
+   "head": "Stop the cancellation before it is requested",
+   "text": "The AI reads tariff usage, support contacts and plan changes per customer to spot who is about to leave. It picks the offer, channel and moment for each one.",
+   "kpi": "28%",
+   "kpi_label": "lower churn, measured at Flytxt telecom clients"
+  },
+  {
+   "head": "Add home internet when it fits",
+   "text": "Next best tariff, home internet or TV add-on per customer, triggered by what they actually use. No more blanket upgrade emails to people already on the right plan.",
+   "kpi": "+17%",
+   "kpi_label": "category subscriptions at an OTT client"
+  },
+  {
+   "head": "Keep TV viewing going every week",
+   "text": "Personal TV and streaming suggestions per customer, in email and on the homepage, so every household has a reason to watch again this month.",
+   "kpi": "+18%",
+   "kpi_label": "streaming activity at an OTT client"
+  }
+ ],
+ "call_url": "https://calendly.com/tanja-morsch-flytxt/30min",
+ "linkedin": "https://www.linkedin.com/in/tanja-morsch-weekone"
+}
