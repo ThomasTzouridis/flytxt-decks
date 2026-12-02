@@ -1,0 +1,38 @@
+{
+ "slug": "sas-peter",
+ "name": "Peter",
+ "first": "Peter",
+ "company": "SAS",
+ "site": "flysas.com · Scandinavian airline, Sweden",
+ "logo": "sas-peter_logo.png",
+ "shot": "sas-peter_shot.jpg",
+ "headline": "Turn SAS’s booking data into travellers who keep flying with you.",
+ "saw": [
+  "Your homepage asks every visitor to choose a market, language and currency, then offers the same booking path to all +130 destinations, so a frequent flyer sees what a first time visitor sees.",
+  "The signal you already own is what each traveller books, changes and cancels, which routes, when and how far ahead. Today that signal sits in analytics, not in the message the traveller receives.",
+  "Cross-sell, upsell and retention campaigns for each market are typically built by hand, per segment, per month. The traveller who is about to stop flying with you this week gets the same offer as everyone else, or none at all."
+ ],
+ "help_intro": "Three places where an AI that decides per traveller, not per segment, pays for itself in the first quarter.",
+ "cases": [
+  {
+   "head": "Stop the cancellation before it happens",
+   "text": "Booking changes and cancellations flag who is drifting away. The AI picks the right offer, channel and moment for each traveller, and learns what keeps them flying with SAS.",
+   "kpi": "28%",
+   "kpi_label": "lower churn, measured at Flytxt telecom clients"
+  },
+  {
+   "head": "Offer the next trip that fits",
+   "text": "Next best offer per traveller, built from booking history and destinations not yet tried, instead of one sale sent to the whole market. Relevance replaces the blanket mail.",
+   "kpi": "8.6%",
+   "kpi_label": "monthly revenue uplift at Vodafone"
+  },
+  {
+   "head": "Keep every traveller engaged between trips",
+   "text": "Personal destination and inspiration nudges across web and email, timed to each traveller’s booking rhythm, so the relationship with SAS stays active between trips.",
+   "kpi": "+18%",
+   "kpi_label": "streaming activity at an OTT client"
+  }
+ ],
+ "call_url": "https://calendly.com/tanja-morsch-flytxt/30min",
+ "linkedin": "https://www.linkedin.com/in/tanja-morsch-weekone"
+}
